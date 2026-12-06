@@ -34,7 +34,7 @@ def polite_get(url, **kw):
     wait = POLITE_DELAY - (time.time() - _last_hit.get(host, 0))
     if wait > 0:
         time.sleep(wait)
-    kw.setdefault("timeout", 30)
+    kw.setdefault("timeout", (10, 30))
     r = session().get(url, **kw)
     _last_hit[host] = time.time()
     r.raise_for_status()
@@ -46,7 +46,7 @@ def polite_post(url, **kw):
     wait = POLITE_DELAY - (time.time() - _last_hit.get(host, 0))
     if wait > 0:
         time.sleep(wait)
-    kw.setdefault("timeout", 30)
+    kw.setdefault("timeout", (10, 30))
     r = session().post(url, **kw)
     _last_hit[host] = time.time()
     return r

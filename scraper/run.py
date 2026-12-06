@@ -24,14 +24,14 @@ COUNTIES = [
     {"id": "boone", "name": "Boone", "seat": "Lebanon", "sheriff": "Boone County Sheriff's Office",
      "sources": [{"vendor": "JailTracker", "url": jailtracker.roster_url("Boone_County_IN"), "run": lambda: jailtracker.scrape("Boone_County_IN", "boone"), "roster": True}]},
     {"id": "putnam", "name": "Putnam", "seat": "Greencastle", "sheriff": "Putnam County Sheriff's Department",
-     "sources": [{"vendor": "INjail Public Access", "url": injail.roster_url("67"), "run": lambda: injail.scrape("67", "putnam"), "roster": True},
+     "sources": [{"vendor": "INjail Public Access", "url": injail.roster_url("67"), "run": lambda: injail.scrape("67", "putnam"), "roster": True, "known_gate": injail.KNOWN_GATE},
                  {"vendor": "JailTracker", "url": jailtracker.roster_url("Putnam_County_IN"), "run": lambda: jailtracker.scrape("Putnam_County_IN", "putnam"), "roster": True}]},
     {"id": "fountain", "name": "Fountain", "seat": "Covington", "sheriff": "Fountain County Sheriff's Office",
-     "sources": [{"vendor": "INjail Public Access", "url": injail.roster_url("23"), "run": lambda: injail.scrape("23", "fountain"), "roster": True}]},
+     "sources": [{"vendor": "INjail Public Access", "url": injail.roster_url("23"), "run": lambda: injail.scrape("23", "fountain"), "roster": True, "known_gate": injail.KNOWN_GATE}]},
     {"id": "parke", "name": "Parke", "seat": "Rockville", "sheriff": "Parke County Sheriff's Office",
      "sources": [{"vendor": "Sheriff news releases", "url": parke.SOURCE, "run": parke.scrape, "roster": False}]},
     {"id": "hendricks", "name": "Hendricks", "seat": "Danville", "sheriff": "Hendricks County Sheriff's Office",
-     "sources": [{"vendor": "INjail Public Access", "url": injail.roster_url("32"), "run": lambda: injail.scrape("32", "hendricks"), "roster": True},
+     "sources": [{"vendor": "INjail Public Access", "url": injail.roster_url("32"), "run": lambda: injail.scrape("32", "hendricks"), "roster": True, "known_gate": injail.KNOWN_GATE},
                  {"vendor": "JailTracker", "url": jailtracker.roster_url("Hendricks_County_IN"), "run": lambda: jailtracker.scrape("Hendricks_County_IN", "hendricks"), "roster": True}]},
     {"id": "clinton", "name": "Clinton", "seat": "Frankfort", "sheriff": "Clinton County Sheriff's Office",
      "sources": [{"vendor": "OCV sheriff site", "url": clinton.SOURCE, "run": clinton.scrape, "roster": True}]},
@@ -134,6 +134,11 @@ def main():
                 st["attempts"].append({"vendor": src["vendor"], "url": src["url"], "result": "gated", "reason": str(e)})
                 st.update(state="gated", note=str(e))
             except Exception as e:  # fault isolation: log and move on
+                if src.get("known_gate"):
+                    reason = f"{src['known_gate']} (this check: {type(e).__name__})"
+                    st["attempts"].append({"vendor": src["vendor"], "url": src["url"], "result": "gated", "reason": reason})
+                    st.update(state="gated", note=reason)
+                    continue
                 st["attempts"].append({"vendor": src["vendor"], "url": src["url"], "result": "error", "reason": f"{type(e).__name__}: {e}"})
                 if st["state"] != "gated":
                     st.update(state="error", error=f"{type(e).__name__}: {e}")

@@ -311,15 +311,19 @@
   }
 
   function gateCard(c) {
-    const reason = c.state === "gated"
-      ? `${esc(c.name)} County's official roster only opens after a person passes a verification step, or the sheriff's site asks automated tools to stay out. Chargedeck doesn't get around either, so we don't collect ${esc(c.name)} bookings. You can still check the official source yourself.`
-      : `The ${esc(c.name)} County source failed on the last check. Chargedeck retries every hour and keeps everything collected so far.`;
+    const note = c.note || c.error || "";
+    const robots = /robots\.txt/i.test(note);
+    const reason = c.state !== "gated"
+      ? `The ${esc(c.name)} County source failed on the last check. Chargedeck retries every hour and keeps everything collected so far.`
+      : robots
+        ? `${esc(c.name)} County's sheriff's site publishes bookings, but its robots.txt file asks automated tools not to collect from it. Chargedeck respects that, so ${esc(c.name)} bookings aren't collected here. You can still read the official page yourself.`
+        : `${esc(c.name)} County's official roster only opens after a person solves a captcha. Chargedeck doesn't solve or get around captchas, so ${esc(c.name)} bookings aren't collected here. You can still check the official roster yourself.`;
     return `<div class="gate rv">
-      <span class="tag">${stateDot(c)}${c.state === "gated" ? "Source requires verification" : "Source error"}</span>
+      <span class="tag">${stateDot(c)}${esc(c.vendor)}</span>
       <h2>${c.state === "gated" ? `${esc(c.name)} bookings aren't collected` : "Temporarily unavailable"}</h2>
       <p>${reason}</p>
-      <div class="why">${esc(c.note || c.error || "")}<br>Last checked ${esc(relTime(c.lastRun))}</div>
-      <a class="btn btn-primary" href="${esc(c.sourceUrl)}" target="_blank" rel="noopener">Open the official roster ${ICON.ext}</a>
+      <div class="why">${esc(note)}<br>Last checked ${esc(relTime(c.lastRun))}. Checked again every hour.</div>
+      <a class="btn btn-primary" href="${esc(c.sourceUrl)}" target="_blank" rel="noopener">Open the official ${robots ? "page" : "roster"} ${ICON.ext}</a>
     </div>`;
   }
 
@@ -450,7 +454,7 @@
     const bw = 100 / 14;
     view.innerHTML = `<div class="wrap">
       <a class="back" href="#/counties">${ICON.back}Counties</a>
-      <header class="ch"><div class="eyebrow">${stateDot(c)}${esc(stateLabel(c))}</div><h1 class="rv">${esc(c.name)}<span>County · ${esc(c.seat)}</span></h1></header>
+      <header class="ch"><div class="eyebrow">${stateDot(c)}${esc(stateLabel(c))}</div><h1 class="rv" style="font-size:min(${(118 / Math.max(5, c.name.length)).toFixed(1)}vw, 6rem)">${esc(c.name)}<span>County · ${esc(c.seat)}</span></h1></header>
       ${c.state !== "live" ? gateCard(c) : ""}
       ${rows.length || c.state === "live" ? `
       <div class="tiles rv">

@@ -10,6 +10,7 @@ import re
 from common import Gated, booking, class_from_text, level_from_text, make_id, polite_get, polite_post, save_photo
 
 BASE = "https://public.indianajail.gov"
+KNOWN_GATE = "INjail search requires a Google reCAPTCHA token on every request"
 
 
 def roster_url(fips):
