@@ -1,0 +1,209 @@
+{
+  "counties": {
+    "boone": {
+      "attempts": [
+        {
+          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+          "result": "gated",
+          "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Boone_County_IN",
+          "vendor": "JailTracker"
+        }
+      ],
+      "error": null,
+      "id": "boone",
+      "lastRun": "2026-12-06T21:12:18Z",
+      "lastSuccess": null,
+      "name": "Boone",
+      "newThisRun": 0,
+      "note": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+      "order": 2,
+      "seat": "Lebanon",
+      "sheriff": "Boone County Sheriff's Office",
+      "sourceUrl": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Boone_County_IN",
+      "state": "gated",
+      "total": 0,
+      "vendor": "JailTracker"
+    },
+    "clinton": {
+      "attempts": [
+        {
+          "reason": "Sheriff's site robots.txt disallows automated access (User-agent: * Disallow: /)",
+          "result": "gated",
+          "url": "https://www.clintoncountysheriff.com/inmateSearch",
+          "vendor": "OCV sheriff site"
+        }
+      ],
+      "error": null,
+      "id": "clinton",
+      "lastRun": "2026-12-06T21:12:18Z",
+      "lastSuccess": null,
+      "name": "Clinton",
+      "newThisRun": 0,
+      "note": "Sheriff's site robots.txt disallows automated access (User-agent: * Disallow: /)",
+      "order": 7,
+      "seat": "Frankfort",
+      "sheriff": "Clinton County Sheriff's Office",
+      "sourceUrl": "https://www.clintoncountysheriff.com/inmateSearch",
+      "state": "gated",
+      "total": 0,
+      "vendor": "OCV sheriff site"
+    },
+    "fountain": {
+      "attempts": [
+        {
+          "reason": "INjail search requires a Google reCAPTCHA token on every request",
+          "result": "gated",
+          "url": "https://public.indianajail.gov/search",
+          "vendor": "INjail Public Access"
+        }
+      ],
+      "error": null,
+      "id": "fountain",
+      "lastRun": "2026-12-06T21:12:18Z",
+      "lastSuccess": null,
+      "name": "Fountain",
+      "newThisRun": 0,
+      "note": "INjail search requires a Google reCAPTCHA token on every request",
+      "order": 4,
+      "seat": "Covington",
+      "sheriff": "Fountain County Sheriff's Office",
+      "sourceUrl": "https://public.indianajail.gov/search",
+      "state": "gated",
+      "total": 0,
+      "vendor": "INjail Public Access"
+    },
+    "hendricks": {
+      "attempts": [
+        {
+          "reason": "INjail search requires a Google reCAPTCHA token on every request",
+          "result": "gated",
+          "url": "https://public.indianajail.gov/search",
+          "vendor": "INjail Public Access"
+        },
+        {
+          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+          "result": "gated",
+          "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Hendricks_County_IN",
+          "vendor": "JailTracker"
+        }
+      ],
+      "error": null,
+      "id": "hendricks",
+      "lastRun": "2026-12-06T21:12:18Z",
+      "lastSuccess": null,
+      "name": "Hendricks",
+      "newThisRun": 0,
+      "note": "INjail Public Access: INjail search requires a Google reCAPTCHA token on every request / JailTracker: JailTracker roster requires solving an image captcha (captchaRequired=true)",
+      "order": 6,
+      "seat": "Danville",
+      "sheriff": "Hendricks County Sheriff's Office",
+      "sourceUrl": "https://public.indianajail.gov/search",
+      "state": "gated",
+      "total": 0,
+      "vendor": "INjail Public Access"
+    },
+    "montgomery": {
+      "attempts": [
+        {
+          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+          "result": "gated",
+          "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/MONTGOMERY_COUNTY_IN",
+          "vendor": "JailTracker"
+        }
+      ],
+      "error": null,
+      "id": "montgomery",
+      "lastRun": "2026-12-06T21:12:18Z",
+      "lastSuccess": null,
+      "name": "Montgomery",
+      "newThisRun": 0,
+      "note": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+      "order": 0,
+      "seat": "Crawfordsville",
+      "sheriff": "Montgomery County Sheriff's Office",
+      "sourceUrl": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/MONTGOMERY_COUNTY_IN",
+      "state": "gated",
+      "total": 0,
+      "vendor": "JailTracker"
+    },
+    "parke": {
+      "attempts": [
+        {
+          "result": "ok (5 records)",
+          "vendor": "Sheriff news releases"
+        }
+      ],
+      "error": null,
+      "id": "parke",
+      "lastFetched": 5,
+      "lastRun": "2026-12-06T21:12:18Z",
+      "lastSuccess": "2026-12-06T21:12:18Z",
+      "name": "Parke",
+      "newThisRun": 0,
+      "note": null,
+      "order": 5,
+      "roster": false,
+      "seat": "Rockville",
+      "sheriff": "Parke County Sheriff's Office",
+      "sourceUrl": "https://www.parkecountysheriff.net/",
+      "state": "live",
+      "total": 5,
+      "vendor": "Sheriff news releases"
+    },
+    "putnam": {
+      "attempts": [
+        {
+          "reason": "INjail search requires a Google reCAPTCHA token on every request",
+          "result": "gated",
+          "url": "https://public.indianajail.gov/search",
+          "vendor": "INjail Public Access"
+        },
+        {
+          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+          "result": "gated",
+          "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Putnam_County_IN",
+          "vendor": "JailTracker"
+        }
+      ],
+      "error": null,
+      "id": "putnam",
+      "lastRun": "2026-12-06T21:12:18Z",
+      "lastSuccess": null,
+      "name": "Putnam",
+      "newThisRun": 0,
+      "note": "INjail Public Access: INjail search requires a Google reCAPTCHA token on every request / JailTracker: JailTracker roster requires solving an image captcha (captchaRequired=true)",
+      "order": 3,
+      "seat": "Greencastle",
+      "sheriff": "Putnam County Sheriff's Department",
+      "sourceUrl": "https://public.indianajail.gov/search",
+      "state": "gated",
+      "total": 0,
+      "vendor": "INjail Public Access"
+    },
+    "tippecanoe": {
+      "attempts": [
+        {
+          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+          "result": "gated",
+          "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Tippecanoe_County_IN",
+          "vendor": "JailTracker"
+        }
+      ],
+      "error": null,
+      "id": "tippecanoe",
+      "lastRun": "2026-12-06T21:12:18Z",
+      "lastSuccess": null,
+      "name": "Tippecanoe",
+      "newThisRun": 0,
+      "note": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+      "order": 1,
+      "seat": "Lafayette",
+      "sheriff": "Tippecanoe County Sheriff's Office",
+      "sourceUrl": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Tippecanoe_County_IN",
+      "state": "gated",
+      "total": 0,
+      "vendor": "JailTracker"
+    }
+  },
+  "generatedAt": "2026-12-06T21:12:18Z"
+}

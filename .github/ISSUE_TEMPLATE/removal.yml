@@ -1,0 +1,33 @@
+name: Removal or correction request
+description: Ask for a booking to be removed or corrected. Free, always. Note that issues are public; email is private.
+title: "Removal or correction request"
+labels: ["removal-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** If you'd rather keep your request private, use the email option on the site's removal page instead.
+        Chargedeck never charges to remove or change a record.
+  - type: input
+    id: booking
+    attributes:
+      label: Booking link or ID
+      placeholder: https://justuseflint.github.io/chargedeck/#/booking/...
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: What do you need?
+      options:
+        - Remove this record
+        - Correct a detail
+        - Charges were dismissed or reduced
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What's wrong, and anything that helps us check it (case number, court outcome). Don't post sensitive personal information.

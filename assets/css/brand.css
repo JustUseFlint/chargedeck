@@ -1,0 +1,64 @@
+/* Chargedeck brand tokens. Change the look here; app.css only reads these. */
+:root {
+  /* Palette: night ink surfaces, warm paper type, one mint signal colour. */
+  --ink-0: #07090c;
+  --ink-1: #0c0f14;
+  --ink-2: #12161d;
+  --ink-3: #191e27;
+  --ink-4: #222835;
+  --line: #262d3b;
+  --line-soft: #1c212c;
+  --paper: #f2efe6;
+  --paper-2: #c9c6bd;
+  --mute: #8f97a8;
+  --mute-2: #636b7c;
+
+  --signal: #3df0c2;        /* brand mint */
+  --signal-ink: #04231b;    /* text on mint */
+  --signal-soft: rgba(61, 240, 194, .12);
+
+  /* Charge levels: colour-coded, never the brand colour. */
+  --felony: #ff5468;
+  --felony-soft: rgba(255, 84, 104, .14);
+  --misd: #ffb22e;
+  --misd-soft: rgba(255, 178, 46, .14);
+  --infr: #7cc8ff;
+  --infr-soft: rgba(124, 200, 255, .14);
+  --unk: #9aa2b4;
+  --unk-soft: rgba(154, 162, 180, .12);
+
+  /* Type */
+  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --wdth-display: 118;      /* Archivo width axis: expanded for the brand voice */
+  --wdth-tight: 88;
+
+  --fs-xs: .78rem;
+  --fs-sm: .9rem;
+  --fs-md: 1.02rem;
+  --fs-lg: 1.22rem;
+  --fs-xl: 1.6rem;
+  --fs-2xl: 2.2rem;
+  --fs-3xl: clamp(2.6rem, 9vw, 4.6rem);
+  --fs-num: clamp(2.1rem, 7.4vw, 3.6rem);
+
+  /* Spacing (4pt base) */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 20px;
+  --s-6: 24px; --s-7: 32px; --s-8: 40px; --s-9: 56px; --s-10: 80px;
+  --gutter: 20px;
+  --max: 1180px;
+  --tap: 44px;
+
+  /* Shape */
+  --r-xs: 6px; --r-sm: 10px; --r-md: 14px; --r-lg: 20px; --r-xl: 28px; --r-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(.2, .8, .2, 1);
+  --ease-spring: cubic-bezier(.34, 1.4, .5, 1);
+  --t-fast: 140ms;
+  --t-med: 260ms;
+  --t-slow: 520ms;
+}
+
+::selection { background: var(--signal); color: var(--signal-ink); }
