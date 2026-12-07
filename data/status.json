@@ -3,24 +3,24 @@
     "boone": {
       "attempts": [
         {
-          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
-          "result": "gated",
+          "reason": "HTTPError: 404 Client Error: Not Found for url: https://omsweb.public-safety-cloud.com/jtclientweb/Offender/Boone_County_IN/AgencyOptions",
+          "result": "error",
           "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Boone_County_IN",
           "vendor": "JailTracker"
         }
       ],
-      "error": null,
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://omsweb.public-safety-cloud.com/jtclientweb/Offender/Boone_County_IN/AgencyOptions",
       "id": "boone",
-      "lastRun": "2026-12-07T13:58:56Z",
+      "lastRun": "2026-12-07T14:45:12Z",
       "lastSuccess": null,
       "name": "Boone",
       "newThisRun": 0,
-      "note": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+      "note": null,
       "order": 2,
       "seat": "Lebanon",
       "sheriff": "Boone County Sheriff's Office",
       "sourceUrl": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Boone_County_IN",
-      "state": "gated",
+      "state": "error",
       "total": 0,
       "vendor": "JailTracker"
     },
@@ -35,7 +35,7 @@
       ],
       "error": null,
       "id": "clinton",
-      "lastRun": "2026-12-07T13:58:56Z",
+      "lastRun": "2026-12-07T14:45:12Z",
       "lastSuccess": null,
       "name": "Clinton",
       "newThisRun": 0,
@@ -51,7 +51,7 @@
     "fountain": {
       "attempts": [
         {
-          "reason": "INjail search requires a Google reCAPTCHA token on every request",
+          "reason": "INjail search requires a Google reCAPTCHA token on every request (this check: ConnectTimeout)",
           "result": "gated",
           "url": "https://public.indianajail.gov/search",
           "vendor": "INjail Public Access"
@@ -59,11 +59,11 @@
       ],
       "error": null,
       "id": "fountain",
-      "lastRun": "2026-12-07T13:58:56Z",
+      "lastRun": "2026-12-07T14:45:12Z",
       "lastSuccess": null,
       "name": "Fountain",
       "newThisRun": 0,
-      "note": "INjail search requires a Google reCAPTCHA token on every request",
+      "note": "INjail search requires a Google reCAPTCHA token on every request (this check: ConnectTimeout)",
       "order": 4,
       "seat": "Covington",
       "sheriff": "Fountain County Sheriff's Office",
@@ -75,25 +75,25 @@
     "hendricks": {
       "attempts": [
         {
-          "reason": "INjail search requires a Google reCAPTCHA token on every request",
+          "reason": "INjail search requires a Google reCAPTCHA token on every request (this check: ConnectTimeout)",
           "result": "gated",
           "url": "https://public.indianajail.gov/search",
           "vendor": "INjail Public Access"
         },
         {
-          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
-          "result": "gated",
+          "reason": "HTTPError: 404 Client Error: Not Found for url: https://omsweb.public-safety-cloud.com/jtclientweb/Offender/Hendricks_County_IN/AgencyOptions",
+          "result": "error",
           "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Hendricks_County_IN",
           "vendor": "JailTracker"
         }
       ],
       "error": null,
       "id": "hendricks",
-      "lastRun": "2026-12-07T13:58:56Z",
+      "lastRun": "2026-12-07T14:45:12Z",
       "lastSuccess": null,
       "name": "Hendricks",
       "newThisRun": 0,
-      "note": "INjail Public Access: INjail search requires a Google reCAPTCHA token on every request / JailTracker: JailTracker roster requires solving an image captcha (captchaRequired=true)",
+      "note": "INjail search requires a Google reCAPTCHA token on every request (this check: ConnectTimeout)",
       "order": 6,
       "seat": "Danville",
       "sheriff": "Hendricks County Sheriff's Office",
@@ -105,24 +105,24 @@
     "montgomery": {
       "attempts": [
         {
-          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
-          "result": "gated",
+          "reason": "HTTPError: 404 Client Error: Not Found for url: https://omsweb.public-safety-cloud.com/jtclientweb/Offender/MONTGOMERY_COUNTY_IN/AgencyOptions",
+          "result": "error",
           "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/MONTGOMERY_COUNTY_IN",
           "vendor": "JailTracker"
         }
       ],
-      "error": null,
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://omsweb.public-safety-cloud.com/jtclientweb/Offender/MONTGOMERY_COUNTY_IN/AgencyOptions",
       "id": "montgomery",
-      "lastRun": "2026-12-07T13:58:56Z",
+      "lastRun": "2026-12-07T14:45:12Z",
       "lastSuccess": null,
       "name": "Montgomery",
       "newThisRun": 0,
-      "note": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+      "note": null,
       "order": 0,
       "seat": "Crawfordsville",
       "sheriff": "Montgomery County Sheriff's Office",
       "sourceUrl": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/MONTGOMERY_COUNTY_IN",
-      "state": "gated",
+      "state": "error",
       "total": 0,
       "vendor": "JailTracker"
     },
@@ -136,8 +136,8 @@
       "error": null,
       "id": "parke",
       "lastFetched": 5,
-      "lastRun": "2026-12-07T13:58:56Z",
-      "lastSuccess": "2026-12-07T13:58:56Z",
+      "lastRun": "2026-12-07T14:45:12Z",
+      "lastSuccess": "2026-12-07T14:45:12Z",
       "name": "Parke",
       "newThisRun": 0,
       "note": null,
@@ -153,25 +153,25 @@
     "putnam": {
       "attempts": [
         {
-          "reason": "INjail search requires a Google reCAPTCHA token on every request",
+          "reason": "INjail search requires a Google reCAPTCHA token on every request (this check: ConnectTimeout)",
           "result": "gated",
           "url": "https://public.indianajail.gov/search",
           "vendor": "INjail Public Access"
         },
         {
-          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
-          "result": "gated",
+          "reason": "HTTPError: 404 Client Error: Not Found for url: https://omsweb.public-safety-cloud.com/jtclientweb/Offender/Putnam_County_IN/AgencyOptions",
+          "result": "error",
           "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Putnam_County_IN",
           "vendor": "JailTracker"
         }
       ],
       "error": null,
       "id": "putnam",
-      "lastRun": "2026-12-07T13:58:56Z",
+      "lastRun": "2026-12-07T14:45:12Z",
       "lastSuccess": null,
       "name": "Putnam",
       "newThisRun": 0,
-      "note": "INjail Public Access: INjail search requires a Google reCAPTCHA token on every request / JailTracker: JailTracker roster requires solving an image captcha (captchaRequired=true)",
+      "note": "INjail search requires a Google reCAPTCHA token on every request (this check: ConnectTimeout)",
       "order": 3,
       "seat": "Greencastle",
       "sheriff": "Putnam County Sheriff's Department",
@@ -183,27 +183,27 @@
     "tippecanoe": {
       "attempts": [
         {
-          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
-          "result": "gated",
+          "reason": "HTTPError: 404 Client Error: Not Found for url: https://omsweb.public-safety-cloud.com/jtclientweb/Offender/Tippecanoe_County_IN/AgencyOptions",
+          "result": "error",
           "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Tippecanoe_County_IN",
           "vendor": "JailTracker"
         }
       ],
-      "error": null,
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://omsweb.public-safety-cloud.com/jtclientweb/Offender/Tippecanoe_County_IN/AgencyOptions",
       "id": "tippecanoe",
-      "lastRun": "2026-12-07T13:58:56Z",
+      "lastRun": "2026-12-07T14:45:12Z",
       "lastSuccess": null,
       "name": "Tippecanoe",
       "newThisRun": 0,
-      "note": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+      "note": null,
       "order": 1,
       "seat": "Lafayette",
       "sheriff": "Tippecanoe County Sheriff's Office",
       "sourceUrl": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Tippecanoe_County_IN",
-      "state": "gated",
+      "state": "error",
       "total": 0,
       "vendor": "JailTracker"
     }
   },
-  "generatedAt": "2026-12-07T13:58:56Z"
+  "generatedAt": "2026-12-07T14:45:12Z"
 }
