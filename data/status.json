@@ -3,24 +3,24 @@
     "boone": {
       "attempts": [
         {
-          "reason": "ConnectTimeout: HTTPSConnectionPool(host='omsweb.public-safety-cloud.com', port=443): Max retries exceeded with url: /jtclientweb/Offender/Boone_County_IN/AgencyOptions (Caused by ConnectTimeoutError(<HTTPSConnection(host='omsweb.public-safety-cloud.com', port=443) at 0x7f2fac5b37a0>, 'Connection to omsweb.public-safety-cloud.com timed out. (connect timeout=10)'))",
-          "result": "error",
+          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+          "result": "gated",
           "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Boone_County_IN",
           "vendor": "JailTracker"
         }
       ],
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='omsweb.public-safety-cloud.com', port=443): Max retries exceeded with url: /jtclientweb/Offender/Boone_County_IN/AgencyOptions (Caused by ConnectTimeoutError(<HTTPSConnection(host='omsweb.public-safety-cloud.com', port=443) at 0x7f2fac5b37a0>, 'Connection to omsweb.public-safety-cloud.com timed out. (connect timeout=10)'))",
+      "error": null,
       "id": "boone",
-      "lastRun": "2026-12-23T04:57:48Z",
+      "lastRun": "2026-12-23T10:39:32Z",
       "lastSuccess": null,
       "name": "Boone",
       "newThisRun": 0,
-      "note": null,
+      "note": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
       "order": 2,
       "seat": "Lebanon",
       "sheriff": "Boone County Sheriff's Office",
       "sourceUrl": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Boone_County_IN",
-      "state": "error",
+      "state": "gated",
       "total": 0,
       "vendor": "JailTracker"
     },
@@ -35,7 +35,7 @@
       ],
       "error": null,
       "id": "clinton",
-      "lastRun": "2026-12-23T04:57:48Z",
+      "lastRun": "2026-12-23T10:39:32Z",
       "lastSuccess": null,
       "name": "Clinton",
       "newThisRun": 0,
@@ -51,7 +51,7 @@
     "fountain": {
       "attempts": [
         {
-          "reason": "INjail search requires a Google reCAPTCHA token on every request (this check: ConnectTimeout)",
+          "reason": "INjail search requires a Google reCAPTCHA token on every request",
           "result": "gated",
           "url": "https://public.indianajail.gov/search",
           "vendor": "INjail Public Access"
@@ -59,11 +59,11 @@
       ],
       "error": null,
       "id": "fountain",
-      "lastRun": "2026-12-23T04:57:48Z",
+      "lastRun": "2026-12-23T10:39:32Z",
       "lastSuccess": null,
       "name": "Fountain",
       "newThisRun": 0,
-      "note": "INjail search requires a Google reCAPTCHA token on every request (this check: ConnectTimeout)",
+      "note": "INjail search requires a Google reCAPTCHA token on every request",
       "order": 4,
       "seat": "Covington",
       "sheriff": "Fountain County Sheriff's Office",
@@ -75,25 +75,25 @@
     "hendricks": {
       "attempts": [
         {
-          "reason": "INjail search requires a Google reCAPTCHA token on every request (this check: ConnectTimeout)",
+          "reason": "INjail search requires a Google reCAPTCHA token on every request",
           "result": "gated",
           "url": "https://public.indianajail.gov/search",
           "vendor": "INjail Public Access"
         },
         {
-          "reason": "ConnectTimeout: HTTPSConnectionPool(host='omsweb.public-safety-cloud.com', port=443): Max retries exceeded with url: /jtclientweb/Offender/Hendricks_County_IN/AgencyOptions (Caused by ConnectTimeoutError(<HTTPSConnection(host='omsweb.public-safety-cloud.com', port=443) at 0x7f2fac5b3e00>, 'Connection to omsweb.public-safety-cloud.com timed out. (connect timeout=10)'))",
-          "result": "error",
+          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+          "result": "gated",
           "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Hendricks_County_IN",
           "vendor": "JailTracker"
         }
       ],
       "error": null,
       "id": "hendricks",
-      "lastRun": "2026-12-23T04:57:48Z",
+      "lastRun": "2026-12-23T10:39:32Z",
       "lastSuccess": null,
       "name": "Hendricks",
       "newThisRun": 0,
-      "note": "INjail search requires a Google reCAPTCHA token on every request (this check: ConnectTimeout)",
+      "note": "INjail Public Access: INjail search requires a Google reCAPTCHA token on every request / JailTracker: JailTracker roster requires solving an image captcha (captchaRequired=true)",
       "order": 6,
       "seat": "Danville",
       "sheriff": "Hendricks County Sheriff's Office",
@@ -105,24 +105,24 @@
     "montgomery": {
       "attempts": [
         {
-          "reason": "ConnectTimeout: HTTPSConnectionPool(host='omsweb.public-safety-cloud.com', port=443): Max retries exceeded with url: /jtclientweb/Offender/MONTGOMERY_COUNTY_IN/AgencyOptions (Caused by ConnectTimeoutError(<HTTPSConnection(host='omsweb.public-safety-cloud.com', port=443) at 0x7f2fac84db20>, 'Connection to omsweb.public-safety-cloud.com timed out. (connect timeout=10)'))",
-          "result": "error",
+          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+          "result": "gated",
           "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/MONTGOMERY_COUNTY_IN",
           "vendor": "JailTracker"
         }
       ],
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='omsweb.public-safety-cloud.com', port=443): Max retries exceeded with url: /jtclientweb/Offender/MONTGOMERY_COUNTY_IN/AgencyOptions (Caused by ConnectTimeoutError(<HTTPSConnection(host='omsweb.public-safety-cloud.com', port=443) at 0x7f2fac84db20>, 'Connection to omsweb.public-safety-cloud.com timed out. (connect timeout=10)'))",
+      "error": null,
       "id": "montgomery",
-      "lastRun": "2026-12-23T04:57:48Z",
+      "lastRun": "2026-12-23T10:39:32Z",
       "lastSuccess": null,
       "name": "Montgomery",
       "newThisRun": 0,
-      "note": null,
+      "note": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
       "order": 0,
       "seat": "Crawfordsville",
       "sheriff": "Montgomery County Sheriff's Office",
       "sourceUrl": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/MONTGOMERY_COUNTY_IN",
-      "state": "error",
+      "state": "gated",
       "total": 0,
       "vendor": "JailTracker"
     },
@@ -136,8 +136,8 @@
       "error": null,
       "id": "parke",
       "lastFetched": 3,
-      "lastRun": "2026-12-23T04:57:48Z",
-      "lastSuccess": "2026-12-23T04:57:48Z",
+      "lastRun": "2026-12-23T10:39:32Z",
+      "lastSuccess": "2026-12-23T10:39:32Z",
       "name": "Parke",
       "newThisRun": 0,
       "note": null,
@@ -153,25 +153,25 @@
     "putnam": {
       "attempts": [
         {
-          "reason": "INjail search requires a Google reCAPTCHA token on every request (this check: ConnectTimeout)",
+          "reason": "INjail search requires a Google reCAPTCHA token on every request",
           "result": "gated",
           "url": "https://public.indianajail.gov/search",
           "vendor": "INjail Public Access"
         },
         {
-          "reason": "ConnectTimeout: HTTPSConnectionPool(host='omsweb.public-safety-cloud.com', port=443): Max retries exceeded with url: /jtclientweb/Offender/Putnam_County_IN/AgencyOptions (Caused by ConnectTimeoutError(<HTTPSConnection(host='omsweb.public-safety-cloud.com', port=443) at 0x7f2fac5b3d70>, 'Connection to omsweb.public-safety-cloud.com timed out. (connect timeout=10)'))",
-          "result": "error",
+          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+          "result": "gated",
           "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Putnam_County_IN",
           "vendor": "JailTracker"
         }
       ],
       "error": null,
       "id": "putnam",
-      "lastRun": "2026-12-23T04:57:48Z",
+      "lastRun": "2026-12-23T10:39:32Z",
       "lastSuccess": null,
       "name": "Putnam",
       "newThisRun": 0,
-      "note": "INjail search requires a Google reCAPTCHA token on every request (this check: ConnectTimeout)",
+      "note": "INjail Public Access: INjail search requires a Google reCAPTCHA token on every request / JailTracker: JailTracker roster requires solving an image captcha (captchaRequired=true)",
       "order": 3,
       "seat": "Greencastle",
       "sheriff": "Putnam County Sheriff's Department",
@@ -183,27 +183,27 @@
     "tippecanoe": {
       "attempts": [
         {
-          "reason": "ConnectTimeout: HTTPSConnectionPool(host='omsweb.public-safety-cloud.com', port=443): Max retries exceeded with url: /jtclientweb/Offender/Tippecanoe_County_IN/AgencyOptions (Caused by ConnectTimeoutError(<HTTPSConnection(host='omsweb.public-safety-cloud.com', port=443) at 0x7f2fac5b2c00>, 'Connection to omsweb.public-safety-cloud.com timed out. (connect timeout=10)'))",
-          "result": "error",
+          "reason": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
+          "result": "gated",
           "url": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Tippecanoe_County_IN",
           "vendor": "JailTracker"
         }
       ],
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='omsweb.public-safety-cloud.com', port=443): Max retries exceeded with url: /jtclientweb/Offender/Tippecanoe_County_IN/AgencyOptions (Caused by ConnectTimeoutError(<HTTPSConnection(host='omsweb.public-safety-cloud.com', port=443) at 0x7f2fac5b2c00>, 'Connection to omsweb.public-safety-cloud.com timed out. (connect timeout=10)'))",
+      "error": null,
       "id": "tippecanoe",
-      "lastRun": "2026-12-23T04:57:48Z",
+      "lastRun": "2026-12-23T10:39:32Z",
       "lastSuccess": null,
       "name": "Tippecanoe",
       "newThisRun": 0,
-      "note": null,
+      "note": "JailTracker roster requires solving an image captcha (captchaRequired=true)",
       "order": 1,
       "seat": "Lafayette",
       "sheriff": "Tippecanoe County Sheriff's Office",
       "sourceUrl": "https://omsweb.public-safety-cloud.com/jtclientweb/jailtracker/index/Tippecanoe_County_IN",
-      "state": "error",
+      "state": "gated",
       "total": 0,
       "vendor": "JailTracker"
     }
   },
-  "generatedAt": "2026-12-23T04:57:48Z"
+  "generatedAt": "2026-12-23T10:39:32Z"
 }
